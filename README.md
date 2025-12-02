@@ -23,7 +23,7 @@ The notebook includes:
 
 ## 📂 Repository Contents
 
-### ▶️ `Assignment1_CVE_Lakehouse.ipynb`  
+### ▶️ `Nupur_Srivastava_Assignment1_CVE_Lakehouse_16Nov25.ipynb`  
 This notebook contains **all steps** required for Assignment 1, including:
 
 1. **Bronze Layer**

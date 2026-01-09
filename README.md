@@ -1,4 +1,4 @@
-# DIC 587 – Assignment 1: CVE Lakehouse on Databricks  
+# CVE Lakehouse on Databricks  
 **Student:** Nupur Srivastava  
 **Course:** Data Intensive Computing (DIC 587)  
 **Term:** Fall 2025  
@@ -7,7 +7,7 @@
 ---
 
 ## 📌 Overview  
-This repository contains my submission for **Assignment 1: CVE Lakehouse**, implemented in a  
+This repository contains ** CVE Lakehouse Implementation**, on a  
 **single consolidated Python notebook**. 
 The notebook implements the complete Medallion Architecture (Bronze → Silver → Analysis) using  
 Databricks Community Edition and real-world CVE v5 JSON data for the year **2024**.
@@ -24,7 +24,7 @@ The notebook includes:
 ## 📂 Repository Contents
 
 ### ▶️ `Nupur_Srivastava_Assignment1_CVE_Lakehouse_16Nov25.ipynb`  
-This notebook contains **all steps** required for Assignment 1, including:
+This notebook contains **all steps** required, including:
 
 1. **Bronze Layer**
    - Download + extract CVE v5 repository  

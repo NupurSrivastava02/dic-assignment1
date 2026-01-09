@@ -1,10 +1,7 @@
 # CVE Lakehouse on Databricks  
-**Student:** Nupur Srivastava  
-**Course:** Data Intensive Computing (DIC 587)  
-**Term:** Fall 2025  
-**Instructor:** Dr Justin Del Vecchio  
-
 ---
+🧩 Goal
+Build a scalable data lakehouse to ingest, normalize, analyze, and visualize CVE vulnerability data for threat intelligence and security analytics.
 
 ## 📌 Overview  
 This repository contains ** CVE Lakehouse Implementation**, on a  
@@ -23,7 +20,6 @@ The notebook includes:
 
 ## 📂 Repository Contents
 
-### ▶️ `Nupur_Srivastava_Assignment1_CVE_Lakehouse_16Nov25.ipynb`  
 This notebook contains **all steps** required, including:
 
 1. **Bronze Layer**
